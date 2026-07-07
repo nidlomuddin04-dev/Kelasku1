@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Center is (54, 54). Graduation cap within the 66dp safe zone (21 to 87) -->
+    <!-- Shadow effect -->
+    <path
+        android:fillColor="#1F000000"
+        android:pathData="M54,34 L86,47 L54,60 L22,47 Z" />
+    <!-- Main Cap Top (Diamond Plate) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 L86,43 L54,56 L22,43 Z" />
+    <!-- Under layer highlight -->
+    <path
+        android:fillColor="#E0F2F1"
+        android:pathData="M34,48 L34,60 C34,66 40,68 54,68 C68,68 74,66 74,60 L74,48 L54,56.5 Z" />
+    <!-- Main Cap Base -->
+    <path
+        android:fillColor="#26A69A"
+        android:pathData="M36,49 L36,59 C36,64 41,66 54,66 C67,66 72,64 72,59 L72,49 L54,57 Z" />
+    <!-- Gold Tassel and Ribbon -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M54,43 L76,52 L76,65 C74,65 74,68 76,68 C78,68 78,65 76,65 L76,54 Z" />
+</vector>

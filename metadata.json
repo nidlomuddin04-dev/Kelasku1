@@ -1,0 +1,6 @@
+{
+  "name": "Kelasku",
+  "description": "Aplikasi Manajemen Kelas, Presensi Kehadiran, dan Rekapitulasi Rapor Siswa Terintegrasi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
